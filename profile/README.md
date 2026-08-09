@@ -71,16 +71,16 @@ sequenceDiagram
     autonumber
     participant P as Person
     participant C as Control plane
-    participant A as Agent (your machine)
+    participant A as Agent on your machine
 
-    P->>C: New task — "Fix invoice rounding"
+    P->>C: New task, fix invoice rounding
     P->>C: Reserve a workspace
-    C->>C: Allocate branch, database, filestore, ports
-    C-->>A: Typed job — argv, cwd, limits
-    A->>A: Re-derive the argv; refuse on mismatch
-    A->>A: git worktree + fresh database
+    C->>C: Allocate branch, database, filestore and ports
+    C-->>A: Typed job with argv, cwd and limits
+    A->>A: Re-derive the argv and refuse on mismatch
+    A->>A: git worktree and a fresh database
     A-->>C: Succeeded
-    P->>P: Open http://localhost:31069 and work
+    P->>P: Open localhost:31069 and work
 ```
 
 Nothing in that sequence asks a human to remember a port, a database name, or which branch the last piece of work was on.
@@ -116,5 +116,5 @@ These are the decisions that are easy to get wrong and expensive to reverse, so 
 ---
 
 <p align="center">
-  <sub>Built by <a href="https://capps.ai">Capps</a> · Odoo partner</sub>
+  <sub>Built by <a href="https://github.com/Liviuxyz-ctrl">Liviuxyz-ctrl</a></sub>
 </p>
