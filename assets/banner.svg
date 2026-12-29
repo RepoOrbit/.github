@@ -1,109 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="300" viewBox="0 0 1160 300" role="img" aria-label="RepoOrbit — every branch gets its own Odoo">
   <title>RepoOrbit — every branch gets its own Odoo</title>
   <defs>
-    <linearGradient id="surface" x2="1" y2=".5">
-      <stop stop-color="#0b1020" />
-      <stop offset=".5" stop-color="#0f1424" />
-      <stop offset="1" stop-color="#17142e" />
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080c15"/>
+      <stop offset="55%" stop-color="#0d1323"/>
+      <stop offset="100%" stop-color="#141a2e"/>
     </linearGradient>
-    <linearGradient id="sweep">
-      <stop stop-color="#5b8def" />
-      <stop offset=".26" stop-color="#38bdf8" />
-      <stop offset=".50" stop-color="#2ec27e" />
-      <stop offset=".75" stop-color="#5b8def" />
-      <stop offset="1" stop-color="#c79bff" />
-    </linearGradient>
-    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5b8def" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#5b8def" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#c79bff" stop-opacity="0.4"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#5b8def" stop-opacity=".30" />
-      <stop offset="1" stop-color="#5b8def" stop-opacity="0" />
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5b8def" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#5b8def" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#5b8def" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#a8c4ff" opacity=".17" />
-    </pattern>
+    <linearGradient id="orbitA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5b8def" stop-opacity="0.12"/>
+      <stop offset="45%" stop-color="#2ec27e" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#5b8def" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="orbitB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c79bff" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#5b8def" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e0b341" stop-opacity="0.72"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1158" height="298" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
   </defs>
-  <clipPath id="frame">
-    <rect x="1" y="1" width="998" height="222" rx="18" />
-  </clipPath>
-  <g clip-path="url(#frame)">
-    <rect width="1000" height="224" fill="url(#surface)" />
-    <rect width="1000" height="150" fill="url(#grid)" />
-    <ellipse cx="500" cy="78" rx="250" ry="125" fill="url(#halo)" />
-    <g fill="none" stroke="url(#sweep)">
-      <path d="M-30 30.0 C 92 142.0, 130 -58.0, 255 68.0 S 412 62.0, 500 78 S 637 166.0, 758 64.0 S 890 -36.0, 1030 134.0" stroke-width="1.85" opacity="0.240" />
-      <path d="M-30 33.8 C 92 136.5, 130 -51.0, 255 68.7 S 412 60.4, 500 78 S 637 157.5, 758 64.7 S 890 -28.3, 1030 128.6" stroke-width="1.0" opacity="0.295" />
-      <path d="M-30 37.7 C 92 131.0, 130 -43.9, 255 69.4 S 412 58.8, 500 78 S 637 149.0, 758 65.4 S 890 -20.6, 1030 123.3" stroke-width="1.0" opacity="0.349" />
-      <path d="M-30 41.5 C 92 125.4, 130 -36.9, 255 70.2 S 412 57.2, 500 78 S 637 140.6, 758 66.2 S 890 -13.0, 1030 117.9" stroke-width="1.0" opacity="0.402" />
-      <path d="M-30 45.4 C 92 119.9, 130 -29.8, 255 70.9 S 412 55.6, 500 78 S 637 132.1, 758 66.9 S 890 -5.3, 1030 112.6" stroke-width="1.0" opacity="0.452" />
-      <path d="M-30 49.2 C 92 114.4, 130 -22.8, 255 71.6 S 412 54.0, 500 78 S 637 123.6, 758 67.6 S 890 2.4, 1030 107.2" stroke-width="1.0" opacity="0.499" />
-      <path d="M-30 53.0 C 92 108.9, 130 -15.8, 255 72.3 S 412 52.4, 500 78 S 637 115.1, 758 68.3 S 890 10.1, 1030 101.8" stroke-width="1.85" opacity="0.541" />
-      <path d="M-30 56.9 C 92 103.4, 130 -8.7, 255 73.0 S 412 50.8, 500 78 S 637 106.6, 758 69.0 S 890 17.8, 1030 96.5" stroke-width="1.0" opacity="0.579" />
-      <path d="M-30 60.7 C 92 97.8, 130 -1.7, 255 73.8 S 412 49.2, 500 78 S 637 98.2, 758 69.8 S 890 25.4, 1030 91.1" stroke-width="1.0" opacity="0.612" />
-      <path d="M-30 64.6 C 92 92.3, 130 5.4, 255 74.5 S 412 47.6, 500 78 S 637 89.7, 758 70.5 S 890 33.1, 1030 85.8" stroke-width="1.0" opacity="0.638" />
-      <path d="M-30 68.4 C 92 86.8, 130 12.4, 255 75.2 S 412 46.0, 500 78 S 637 81.2, 758 71.2 S 890 40.8, 1030 80.4" stroke-width="1.0" opacity="0.658" />
-      <path d="M-30 72.2 C 92 81.3, 130 19.4, 255 75.9 S 412 44.4, 500 78 S 637 72.7, 758 71.9 S 890 48.5, 1030 75.0" stroke-width="1.0" opacity="0.672" />
-      <path d="M-30 76.1 C 92 75.8, 130 26.5, 255 76.6 S 412 42.8, 500 78 S 637 64.2, 758 72.6 S 890 56.2, 1030 69.7" stroke-width="1.85" opacity="0.679" />
-      <path d="M-30 79.9 C 92 70.2, 130 33.5, 255 77.4 S 412 41.2, 500 78 S 637 55.8, 758 73.4 S 890 63.8, 1030 64.3" stroke-width="1.0" opacity="0.679" />
-      <path d="M-30 83.8 C 92 64.7, 130 40.6, 255 78.1 S 412 39.6, 500 78 S 637 47.3, 758 74.1 S 890 71.5, 1030 59.0" stroke-width="1.0" opacity="0.672" />
-      <path d="M-30 87.6 C 92 59.2, 130 47.6, 255 78.8 S 412 38.0, 500 78 S 637 38.8, 758 74.8 S 890 79.2, 1030 53.6" stroke-width="1.0" opacity="0.658" />
-      <path d="M-30 91.4 C 92 53.7, 130 54.6, 255 79.5 S 412 36.4, 500 78 S 637 30.3, 758 75.5 S 890 86.9, 1030 48.2" stroke-width="1.0" opacity="0.638" />
-      <path d="M-30 95.3 C 92 48.2, 130 61.7, 255 80.2 S 412 34.8, 500 78 S 637 21.8, 758 76.2 S 890 94.6, 1030 42.9" stroke-width="1.0" opacity="0.612" />
-      <path d="M-30 99.1 C 92 42.6, 130 68.7, 255 81.0 S 412 33.2, 500 78 S 637 13.4, 758 77.0 S 890 102.2, 1030 37.5" stroke-width="1.85" opacity="0.579" />
-      <path d="M-30 103.0 C 92 37.1, 130 75.8, 255 81.7 S 412 31.6, 500 78 S 637 4.9, 758 77.7 S 890 109.9, 1030 32.2" stroke-width="1.0" opacity="0.541" />
-      <path d="M-30 106.8 C 92 31.6, 130 82.8, 255 82.4 S 412 30.0, 500 78 S 637 -3.6, 758 78.4 S 890 117.6, 1030 26.8" stroke-width="1.0" opacity="0.499" />
-      <path d="M-30 110.6 C 92 26.1, 130 89.8, 255 83.1 S 412 28.4, 500 78 S 637 -12.1, 758 79.1 S 890 125.3, 1030 21.4" stroke-width="1.0" opacity="0.452" />
-      <path d="M-30 114.5 C 92 20.6, 130 96.9, 255 83.8 S 412 26.8, 500 78 S 637 -20.6, 758 79.8 S 890 133.0, 1030 16.1" stroke-width="1.0" opacity="0.402" />
-      <path d="M-30 118.3 C 92 15.0, 130 103.9, 255 84.6 S 412 25.2, 500 78 S 637 -29.0, 758 80.6 S 890 140.6, 1030 10.7" stroke-width="1.0" opacity="0.349" />
-      <path d="M-30 122.2 C 92 9.5, 130 111.0, 255 85.3 S 412 23.6, 500 78 S 637 -37.5, 758 81.3 S 890 148.3, 1030 5.4" stroke-width="1.85" opacity="0.295" />
-      <path d="M-30 126.0 C 92 4.0, 130 118.0, 255 86.0 S 412 22.0, 500 78 S 637 -46.0, 758 82.0 S 890 156.0, 1030 0.0" stroke-width="1.0" opacity="0.240" />
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1160" height="300" fill="url(#space)"/>
+
+    <!-- Subtle starfield -->
+    <g fill="#a8c4ff">
+      <circle cx="540" cy="42" r="1.1" opacity="0.35"/>
+      <circle cx="618" cy="248" r="1.0" opacity="0.28"/>
+      <circle cx="712" cy="34" r="1.3" opacity="0.40"/>
+      <circle cx="990" cy="48" r="1.1" opacity="0.35"/>
+      <circle cx="1084" cy="94" r="1.4" opacity="0.42"/>
+      <circle cx="1112" cy="238" r="1.1" opacity="0.30"/>
+      <circle cx="650" cy="90" r="0.9" opacity="0.25"/>
+      <circle cx="1040" cy="264" r="1.0" opacity="0.25"/>
     </g>
 
-    <!-- Centered RepoOrbit emblem (faithfully echoing assets/logo.svg) -->
-    <g transform="translate(444,21)">
-      <rect x="3" y="3" width="106" height="106" rx="28" fill="#0d1324" stroke="#5b8def" stroke-width="2.6" />
-      <rect x="8" y="8" width="96" height="96" rx="24" fill="none" stroke="#8fb3ff" opacity=".28" />
-      <g transform="translate(56,50)">
-        <ellipse rx="34" ry="13" fill="none" stroke="url(#track)" stroke-width="2.2" transform="rotate(-20)" />
-        <ellipse rx="27" ry="23" fill="none" stroke="#5b8def" stroke-opacity="0.42" stroke-width="1.8" transform="rotate(26)" />
-        <ellipse rx="19" ry="19" fill="none" stroke="#c79bff" stroke-opacity="0.38" stroke-width="1.8" />
-        <circle r="10" fill="#5b8def" fill-opacity="0.22" />
-        <circle r="6.5" fill="#5b8def" />
-        <circle r="6.5" fill="none" stroke="#e6e8ee" stroke-opacity="0.45" stroke-width="1" />
-        <g transform="rotate(-20)">
-          <circle cx="34" cy="0" r="3.4" fill="#2ec27e" />
-          <circle cx="-29" cy="-6.5" r="2.6" fill="#e0b341" />
-        </g>
-        <g transform="rotate(26)">
-          <circle cx="-27" cy="0" r="2.8" fill="#c79bff" />
-          <circle cx="21" cy="-7" r="2.4" fill="#5b8def" />
-        </g>
-        <circle cx="0" cy="-19" r="2.4" fill="#e6e8ee" fill-opacity="0.88" />
+    <!-- Polar reticle around constellation center (860, 150) -->
+    <g transform="translate(860,150)" fill="none" stroke="#5b8def" stroke-opacity="0.10" stroke-width="1">
+      <circle r="136" stroke-dasharray="3 6"/>
+      <circle r="196" stroke-dasharray="2 8"/>
+      <line x1="-220" y1="0" x2="220" y2="0"/>
+      <line x1="0" y1="-150" x2="0" y2="150"/>
+    </g>
+
+    <!-- Constellation: Central Control Plane + 3 isolated branch orbits -->
+    <g transform="translate(860,150)">
+      <circle r="165" fill="url(#coreGlow)"/>
+
+      <!-- Three distinct tilted orbital tracks -->
+      <ellipse rx="192" ry="70" fill="none" stroke="url(#orbitA)" stroke-width="1.8" transform="rotate(-17)"/>
+      <ellipse rx="148" ry="102" fill="none" stroke="url(#orbitB)" stroke-width="1.5" transform="rotate(24)"/>
+      <ellipse rx="96" ry="96" fill="none" stroke="#c79bff" stroke-opacity="0.30" stroke-width="1.3" stroke-dasharray="5 5"/>
+
+      <!-- Control Plane Core -->
+      <circle r="32" fill="#5b8def" fill-opacity="0.14"/>
+      <circle r="21" fill="#101a31" stroke="#5b8def" stroke-width="2.2"/>
+      <circle r="8" fill="#5b8def"/>
+      <circle r="3" fill="#e6efff"/>
+
+      <!-- Satellite 1: client-a (emerald, upper right) -->
+      <g transform="translate(154,-56)">
+        <circle r="11" fill="#2ec27e" fill-opacity="0.18"/>
+        <circle r="5.5" fill="#2ec27e" stroke="#080c15" stroke-width="1.5"/>
       </g>
-      <!-- Micro resource bars -->
-      <rect x="24" y="86" width="26" height="6.5" rx="3.25" fill="#5b8def" />
-      <rect x="54" y="86" width="17" height="6.5" rx="3.25" fill="#2ec27e" />
-      <rect x="75" y="86" width="13" height="6.5" rx="3.25" fill="#c79bff" />
+      <line x1="162" y1="-63" x2="176" y2="-76" stroke="#2ec27e" stroke-opacity="0.6" stroke-width="1"/>
+      <rect x="148" y="-102" width="132" height="24" rx="6" fill="#0d1726" stroke="#2ec27e" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="214" y="-86" text-anchor="middle" class="mono" font-size="11.5" fill="#6ee7b7">client-a · :8069</text>
+
+      <!-- Satellite 2: client-b (amber, lower left) -->
+      <g transform="translate(-128,44)">
+        <circle r="10" fill="#e0b341" fill-opacity="0.18"/>
+        <circle r="5" fill="#e0b341" stroke="#080c15" stroke-width="1.5"/>
+      </g>
+      <line x1="-136" y1="51" x2="-150" y2="66" stroke="#e0b341" stroke-opacity="0.6" stroke-width="1"/>
+      <rect x="-242" y="68" width="132" height="24" rx="6" fill="#171522" stroke="#e0b341" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="-176" y="84" text-anchor="middle" class="mono" font-size="11.5" fill="#f5d061">client-b · :8070</text>
+
+      <!-- Satellite 3: hotfix (lavender, lower right) -->
+      <g transform="translate(82,50)">
+        <circle r="10" fill="#c79bff" fill-opacity="0.18"/>
+        <circle r="5" fill="#c79bff" stroke="#080c15" stroke-width="1.5"/>
+      </g>
+      <line x1="89" y1="57" x2="104" y2="72" stroke="#c79bff" stroke-opacity="0.6" stroke-width="1"/>
+      <rect x="86" y="74" width="124" height="24" rx="6" fill="#141326" stroke="#c79bff" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="148" y="90" text-anchor="middle" class="mono" font-size="11.5" fill="#d8b4fe">hotfix · :8071</text>
+
+      <!-- Secondary unlabelled beacon dot -->
+      <circle cx="-116" cy="-58" r="3.5" fill="#5b8def" opacity="0.85"/>
     </g>
 
-    <!-- Bottom 5-resource isolation strip -->
-    <g font-size="24" font-weight="600" text-anchor="middle">
-      <rect x="28" y="161" width="171" height="8" rx="4" fill="#5b8def" />
-      <text x="113.5" y="203" fill="#6fa0ff">Worktree</text>
-      <rect x="205" y="161" width="203" height="8" rx="4" fill="#2ec27e" />
-      <text x="306.5" y="203" fill="#3bda91">Branch</text>
-      <rect x="414" y="161" width="194" height="8" rx="4" fill="#38bdf8" />
-      <text x="511" y="203" fill="#4cc9ff">Database</text>
-      <rect x="614" y="161" width="189" height="8" rx="4" fill="#c79bff" />
-      <text x="708.5" y="203" fill="#c79bff">Filestore</text>
-      <rect x="809" y="161" width="163" height="8" rx="4" fill="#e0b341" />
-      <text x="890.5" y="203" fill="#f0c35b">Ports</text>
+    <!-- Left Editorial Brand Column -->
+    <g transform="translate(64, 0)">
+      <text x="0" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.2" fill="#5b8def">ORBITAL WORKSPACE CONTROL PLANE</text>
+
+      <text x="-2" y="148" class="sans" font-size="68" font-weight="750" letter-spacing="-1.8" fill="#f0f4fc">Repo<tspan fill="#5b8def">Orbit</tspan></text>
+
+      <text x="0" y="188" class="sans" font-size="22" font-weight="400" fill="#a2adc4">Every branch gets its own Odoo.</text>
+
+      <line x1="0" y1="216" x2="460" y2="216" stroke="#22304d" stroke-width="1"/>
+
+      <text x="0" y="246" class="mono" font-size="13" fill="#8b97b3">
+        <tspan fill="#5b8def">worktree</tspan>  ·  <tspan fill="#2ec27e">branch</tspan>  ·  <tspan fill="#38bdf8">postgres</tspan>  ·  <tspan fill="#c79bff">filestore</tspan>  ·  <tspan fill="#e0b341">ports</tspan>
+      </text>
     </g>
-    <path d="M500 143v34" stroke="white" stroke-width="3" />
-    <circle cx="500" cy="165" r="6.5" fill="#fff" stroke="#0f1424" stroke-width="2.5" />
+
+    <!-- Bottom accent hairline -->
+    <rect x="0" y="297" width="1160" height="3" fill="#5b8def" fill-opacity="0.45"/>
   </g>
-  <rect x="1" y="1" width="998" height="222" rx="18" stroke="#283552" stroke-width="2" fill="none" />
+  <rect x="1" y="1" width="1158" height="298" rx="16" fill="none" stroke="#233252" stroke-width="1.5"/>
 </svg>
